@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --purple:    #7B3FA0;
+  --teal:      #1B7A82;
+  --bg:        #0e0e0e;
+  --text:      #f0f0f0;
+  --muted:     #aaa;
+}
+
+/* ── HERO BANNER ─────────────────────────────── */
+.sn-hero {
+  position: relative;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 80px 60px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.sn-hero__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 70% at 80% 50%, rgba(123,63,160,.45) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 80% at 10% 60%, rgba(27,122,130,.35) 0%, transparent 65%),
+    #0e0e0e;
+}
+
+.sn-hero__bg::before {
+  content: '';
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+  background: rgba(123,63,160,.18);
+  top: -120px;
+  right: -60px;
+  animation: morphBlob 9s ease-in-out infinite alternate;
+}
+
+.sn-hero__bg::after {
+  content: '';
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 45% 55% 40% 60% / 60% 40% 55% 45%;
+  background: rgba(27,122,130,.14);
+  bottom: -100px;
+  left: 30%;
+  animation: morphBlob 12s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes morphBlob {
+  from { border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; }
+  to   { border-radius: 40% 60% 45% 55% / 60% 40% 55% 45%; }
+}
+
+.sn-hero__content {
+  position: relative;
+  max-width: 680px;
+}
+
+.sn-hero__eyebrow {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: var(--purple);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  opacity: 0;
+  animation: fadeUp .6s .1s forwards;
+}
+
+.sn-hero__title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(52px, 7vw, 90px);
+  line-height: .95;
+  color: #fff;
+  margin-bottom: 24px;
+  opacity: 0;
+  animation: fadeUp .6s .25s forwards;
+}
+
+.sn-hero__title span {
+  color: var(--purple);
+}
+
+.sn-hero__desc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted);
+  max-width: 520px;
+  opacity: 0;
+  animation: fadeUp .6s .4s forwards;
+}
+
+/* ── STATS STRIP ─────────────────────────────── */
+.sn-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(255,255,255,.07);
+  border-top: 1px solid rgba(255,255,255,.07);
+  border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.sn-stats__item {
+  padding: 36px 24px;
+  background: rgba(white, white, white, 0);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  animation: fadeUp .5s forwards;
+}
+
+.sn-stats__item:nth-child(1) { animation-delay: .1s; }
+.sn-stats__item:nth-child(2) { animation-delay: .2s; }
+.sn-stats__item:nth-child(3) { animation-delay: .3s; }
+.sn-stats__item:nth-child(4) { animation-delay: .4s; }
+
+.sn-stats__item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(123,63,160,.08), transparent);
+  opacity: 0;
+  transition: opacity .3s;
+}
+
+.sn-stats__item:hover::before {
+  opacity: 1;
+}
+
+.sn-stats__num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 56px;
+  color: var(--purple);
+  line-height: 1;
+  display: block;
+}
+
+.sn-stats__label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* ── ANIMATIONS ──────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+/* ── RESPONSIVE ──────────────────────────────── */
+@media (max-width: 900px) {
+  .sn-hero { padding: 60px 24px; }
+  .sn-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .sn-stats { grid-template-columns: repeat(2, 1fr); }
+  .sn-stats__num { font-size: 40px; }
+}

@@ -28,6 +28,525 @@
   color: #61dafb;
 }
 
+.mi-navbar-custom{
+  height: 70px;
+  overflow: hidden;
+  background-color: rgba(0,0,0,0.0) !important;
+  padding: 1rem 0;
+  /* box-shadow: 0 2px 4px rgba(0,0,0,0.1); */
+  position: fixed;
+  z-index: 1000;
+  width: 100%;
+}
+
+.nav-item{
+  color: #cdcdcd;
+}
+#basic-nav-dropdown{
+  color: #cdcdcd;
+  z-index: 10000;
+}
+.mi-navbar-custom:hover{
+  background-color: white !important;
+  color: black;
+  transition: filter 0.3s ease;
+}
+.mi-navbar-custom:hover .nav-item{
+  color: #282c34;
+}
+.mi-navbar-custom:hover #basic-nav-dropdown{
+  color: #282c34;
+}
+
+.mi-navbar-custom:hover #boton-nav{
+  color: #282c34 !important;
+  border: 1px solid #282c34 !important;
+}
+
+.ubi{
+  padding: 5px;
+  margin: 5px;
+}
+
+.equipos-card{
+  background-size: cover;        /* Cubre todo el card */
+  background-position: center;   /* Centra la imagen */
+  background-repeat: no-repeat;  /* Evita que se repita */
+  margin: 0 auto;  /* Centrado horizontal */
+  /* O también: */
+  margin-left: auto;
+  margin-right: auto;
+  color: white;
+  text-align: left;
+  height: 420px;
+  width: 1200px;
+  filter: brightness(0.6);
+  transition: filter 0.3s ease;
+  /*overflow: hidden;*/
+  border-radius: 20px !important;
+}
+
+.equipos-card:hover{
+  filter: brightness(1);
+  transform: scale(1.05);
+  /*height: 450px;
+  width: 1250px;*/
+  position:relative;
+  box-shadow:5px 10px 10px rgba(0,0,0,0.5);
+}
+
+.cont-card{
+  overflow: hidden;
+}
+.card-text{
+  position: absolute;
+  bottom: 10%;
+  left: 2%;
+}
+
+.boton-card{
+  position: absolute;
+  z-index: 1;
+  bottom: 10%;
+  right: 5%;
+  background-color: rgba(0,0,0,0.0);
+  border-color: black;
+}
+.boton-card:hover{
+  background-color:rgba(246, 0, 0, 1);
+  border-color:#282c34
+}
+
+.img-card{
+  height: 300px;
+  width: 300px;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+}
+
+.profe-card {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  height: 380px;
+  cursor: pointer;
+}
+
+.profe-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide-description {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 12px;
+}
+
+.slide-description strong {
+  display: block;
+  font-size: 14px;
+}
+
+.slide-description p {
+  margin: 2px 0;
+  font-size: 12px;
+  color: #555;
+}
+
+.slide-description a {
+  color: #007bff;
+  font-size: 12px;
+}
+
+/*.slide-item h3 {
+    background: #5f9ea0; /* El color verde de fondo 
+    color: #fff;
+    font-size: 36px;
+    line-height: 100px;
+    margin: 10px;
+    padding: 2%;
+    position: relative;
+    text-align: center;
+}*/
+.slide-item {
+    padding: 0 10px; /* Esto crea el espacio entre el 1, 2 y 3 */
+    box-sizing: border-box;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    height: 380px;
+    cursor: pointer;
+}
+.slide-item img{
+  border-radius: 16px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+  transition: filter 0.3s ease;
+}
+/* El número naranja cuando la slide está activa (al centro) */
+.slick-center img {
+    filter: brightness(1); /* El color naranja del '1' */
+    opacity: 1;
+    transform: scale(1.08); /* Crece un poquito para resaltar */
+    transition: all 300ms ease;
+}
+
+/* Para que las slides de los lados se vean un poco opacas */
+.slick-slide img {
+    transition: all 300ms ease;
+}
+
+.slick-prev:before, .slick-next:before {
+    color: #9254be !important; /* El verde oscuro que usamos antes */
+    font-size: 100px; /* Hacerlas un poco más grandes */
+}
+
+/* Moverlas para que no se salgan del contenedor y el overflow no las corte */
+.slick-prev {
+    left: 10px !important;
+    z-index: 10; /* Asegura que estén por encima de las fotos */
+}
+
+.slick-next {
+    right: 10px !important;
+    z-index: 10;
+}
+
+.Card-Servicio{
+  width: 640px;
+  height: 661px;
+  filter: brightness(0.6);
+  transition: filter 0.3s ease;
+  border-radius: 30px !important;
+}
+
+.Card-Servicio:hover{
+  filter: brightness(1);
+  transition: filter 0.3s ease;
+  transform: scale(1.05);
+  position:relative;
+}
+.card-opciones {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  place-items: center;
+}
+
+.info-card{
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.Card-Servicio:hover .info-card{
+  opacity: 1;
+}
+
+#Logo{
+  height: 80px;
+  object-fit: contain;
+}
+
+.section-1{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  place-items: center;
+}
+
+.image-service{
+  height: 200px;
+}
+
+.cont-img{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  place-items: center;
+}
+.cont-lateral{
+  margin-top: 90px;
+}
+.cont-section2{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  place-items: center;
+}
+
+.carousel-item img{
+  width: 100%;
+  height: 800px;        
+  object-fit: cover;    
+  object-position: center;
+}
+
+.clases-div{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  place-items: center;
+}
+
+.profesor-content{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 8px;
+}
+.profe-img{
+  overflow: hidden;
+  height: 700px;
+  width: 600px;
+  margin-left: 10%;
+  /* margin-top: 10%; */
+}
+.profe-img img{
+  border-radius: 10px;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.Banner-clases{
+  background-size: cover;        /* Cubre todo el card */
+  background-position: center;   /* Centra la imagen */
+  background-repeat: no-repeat;  /* Evita que se repita */
+  margin: 0 auto;  /* Centrado horizontal */
+  height: 350px;
+}
+
+.content-banner{
+  text-align: center;
+  color: white;
+}
+
+.content-banner h1{
+  font-family: 'Poppins', sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.content-banner p{
+  font-family: 'Poppins',sans-serif;
+  font-size: 20px;
+  font-weight: 200;
+}
+
+.content-banner button{
+  font-family: 'Poppins',sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  background-color: rgba(143, 42, 183, 0.2);
+  color: white;
+  width: 227px;
+  height: 48px;
+  margin-left: 5px;
+  border-radius: 10px;
+  border-color: #282c34;
+}
+
+.content-banner button:hover{
+  background-color: rgba(143, 42, 183, 0.2);
+  box-shadow: 5px 5px 10px 2px rgba(0,0,0,0.3);;
+}
+.videos-muestra h1{
+  font-family: 'Poppins', sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  margin-left: 20px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 8px;
+    background-color: #ffffff; /* fondo beige */
+    padding: 16px;
+    height: 100vh;
+}
+    
+.div1 {
+    grid-row: span 3 / span 3;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.div6 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.div7 {
+    grid-column: span 2 / span 2;
+    grid-row: span 6 / span 6;
+    grid-column-start: 4;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.div8 {
+    grid-column: span 2 / span 2;
+    grid-row: span 3 / span 3;
+    grid-row-start: 4;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.div9 {
+    grid-row: span 3 / span 3;
+    grid-column-start: 3;
+    grid-row-start: 4;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.div1, .div6, .div7, .div8, .div9 {
+  /* background-color: #faf7f2;   blanco roto */
+  border: 1.5px solid #2a2a2a; 
+  border-radius: 12px;
+  position: relative;         
+}
+
+.desc-clases{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  /* place-items: center; */
+  margin-top: 20px;
+}
+
+.icon-card{
+  height: 40px;
+}
+
+.estilo-card{
+  background-color: #6D1166;
+  border-radius: 20px;
+  margin-right: 5%;
+  color: white;
+  height: 100px;
+}
+
+.cards-desc{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-right: 5%;
+
+}
+
+.card-sec{
+  margin-top: 10px;
+  background-color: #f3e1f2;
+  border-radius: 20px;
+  position: relative;
+}
+.card-sec img{
+  position: absolute;
+  top: 10px;
+  right: 16px;
+}
+
+.card-sec h1{
+  font-family: 'Poppins',sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.card-sec p{
+  font-family: 'Roboto', sans-serif;
+  font-size: 24px;
+  font-weight: 300;
+}
+
+.queaprende h1{
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #14183e;
+}
+
+.queaprende p{
+  font-family: 'Roboto',sans-serif;
+  font-size: 30px;
+  font-weight: 300;
+}
+
+.desc-profesor{
+  margin-left: 10%;
+}
+
+.desc-profesor h2{
+  font-family: 'Roboto', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+.desc-profesor p{
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 200;
+}
+
+.info-row {
+  display: flex;
+  align-items: baseline; /* alinea por la línea del texto */
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.info-row h2 {
+  min-width: 130px;  /* ancho fijo para que queden alineados */
+  margin: 0;
+}
+
+.info-row p {
+  margin: 0;
+}
+
+.deco-img{
+  position: absolute;
+  top: 1020px;       
+  left: -150px;      
+  width: 1700px;     
+  z-index: -1;       
+  pointer-events: none; 
+}
+.deco-img2{
+  position: absolute;
+  top: 3720px;       
+  left: -50px;      
+  width: 1700px;    
+  z-index: -1;       
+  pointer-events: none;
+}
+
+.App{
+  position: relative;
+  overflow: hidden;
+  overflow-x: hidden;
+}
+
+.visible {
+  display: block;
+}
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
@@ -35,4 +554,5 @@
   to {
     transform: rotate(360deg);
   }
+
 }
